@@ -6,7 +6,57 @@
 
 ---
 
-## 已完成功能
+## 🎉 最新进展：重构为 Python + LangChain 版本 (2025-01-XX)
+
+### ✅ 已完成
+
+#### Python 后端搭建
+- ✅ 创建 FastAPI 服务器 (`backend/main.py`)
+- ✅ 实现 MCP 客户端 (`backend/mcp/client.py`) - 带详细日志输出
+- ✅ 实现 LangChain ReAct Agent (`backend/agent/mcd_agent.py`)
+- ✅ 封装 MCP 工具为 LangChain Tool (`backend/agent/tools.py`)
+- ✅ 安装所有 Python 依赖 (langchain, fastapi, uvicorn 等)
+- ✅ API 接口实现 (health, tools, mcp/call, chat)
+- ✅ 功能验证：Agent 成功调用 MCP 工具（测试：查询积分）
+
+#### 核心优势
+- ✅ **参数传递清晰可见** - 每个工具调用都有详细的输入/输出日志
+- ✅ **类型安全** - Python 类型提示 + Pydantic 验证
+- ✅ **标准化框架** - LangChain ReAct Agent
+- ✅ **易于调试** - 完整的执行链路追踪
+
+#### 前端修复
+- ✅ 修复 MenuWidget 下单功能 - 附加结构化商品信息（productCode + quantity）
+- ✅ 更新 Agent 系统提示 - 识别结构化商品信息
+
+#### 文档
+- ✅ `PYTHON_REFACTOR_PLAN.md` - 完整重构方案
+- ✅ `PYTHON_QUICKSTART.md` - 快速参考指南
+- ✅ `backend/README.md` - 详细使用文档
+- ✅ `start-python.sh` - 一键启动脚本
+
+### ⬜ 待完成
+- ⬜ 前后端集成（前端连接到 Python 后端）
+- ⬜ Widget 解析（从 intermediate_steps 提取）
+- ⬜ 完整功能测试（下单、查询订单等）
+- ⬜ 优化 Prompt 减少解析错误
+- ⬜ Electron 集成 Python 子进程
+
+### 项目结构
+```
+MCDAgent/
+├── backend/           # ✅ Python 后端（新）
+│   ├── main.py
+│   ├── mcp/
+│   └── agent/
+├── mcagent-ui/        # React 前端
+├── src/               # Node.js 后端（旧，待删除）
+└── start-python.sh
+```
+
+---
+
+## 已完成功能（Node.js 版本）
 
 ### 核心 Agent
 - [x] 基于 SSE 流式响应的 AI 对话接口（`/api/chat/stream`）

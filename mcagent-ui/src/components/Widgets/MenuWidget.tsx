@@ -48,8 +48,15 @@ export const MenuWidget: React.FC<MenuWidgetProps> = ({ categories, storeName, o
 
   const handleOrder = () => {
     if (cartItems.length === 0) return;
+    const itemsJson = JSON.stringify(
+      cartItems.map((item) => ({
+        productCode: item.meal.code,
+        quantity: item.quantity,
+        name: item.meal.name
+      }))
+    );
     const lines = cartItems.map((item) => `${item.meal.name} x${item.quantity}`).join('、');
-    onOrder(`我选好了，帮我下单：${lines}`);
+    onOrder(`我选好了，帮我下单：${lines}\n\n商品信息：${itemsJson}`);
   };
 
   return (

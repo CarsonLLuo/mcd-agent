@@ -1,0 +1,6 @@
+.env
+.DS_Store
+npm-debug.log*
+node_modules/
+mcagent-ui/node_modules/
+mcagent-ui/dist/

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>McD MCP Agent</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="bg-shape bg-shape-a"></div>
+    <div class="bg-shape bg-shape-b"></div>
+    <main class="app-shell">
+      <section class="left-panel">
+        <header class="hero">
+          <h1>麦当劳 MCP Agent</h1>
+          <p>支持对话查券、卡包查询和一键领券</p>
+          <div id="status-chip" class="status-chip">检查配置中...</div>
+        </header>
+
+        <section class="quick-actions">
+          <h2>快捷操作</h2>
+          <div class="quick-grid">
+            <button data-action="available-coupons">查询可领券</button>
+            <button data-action="query-my-coupons">查询我的券</button>
+            <button data-action="auto-bind-coupons" class="highlight">一键领券</button>
+            <button data-action="campaign-calendar">本月活动日历</button>
+          </div>
+        </section>
+
+        <section class="coupon-panel">
+          <h2>结构化结果</h2>
+          <div id="coupon-result" class="coupon-result empty">点击上方按钮后展示</div>
+        </section>
+      </section>
+
+      <section class="chat-panel">
+        <div id="chat-log" class="chat-log"></div>
+
+        <form id="chat-form" class="chat-form">
+          <textarea id="chat-input" rows="3" placeholder="例如：我现在有什么优惠券？有没有新的可以领取？"></textarea>
+          <div class="form-actions">
+            <button type="submit" id="send-btn">发送</button>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

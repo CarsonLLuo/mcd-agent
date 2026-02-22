@@ -1,0 +1,17 @@
+{
+  "name": "mcd-mcp-mac-agent",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "electron/main.mjs",
+  "scripts": {
+    "start": "npm run start:desktop",
+    "build:ui": "npm --prefix mcagent-ui run build",
+    "dev:ui": "npm --prefix mcagent-ui run dev",
+    "start:web": "npm run build:ui && node server.mjs",
+    "start:desktop": "npm run build:ui && electron ."
+  },
+  "devDependencies": {
+    "electron": "^33.2.1"
+  }
+}

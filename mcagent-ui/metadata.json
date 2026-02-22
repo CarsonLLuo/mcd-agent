@@ -1,0 +1,5 @@
+{
+  "name": "McAgent UI",
+  "description": "A UI prototype for a McDonald's AI Agent featuring rich interactive widgets for ordering, coupons, and delivery.",
+  "requestFramePermissions": []
+}

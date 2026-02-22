@@ -1,0 +1,20 @@
+export const MCP_TOOL_NAMES = [
+  'list-nutrition-foods',
+  'delivery-query-addresses',
+  'delivery-create-address',
+  'query-store-coupons',
+  'query-meals',
+  'query-meal-detail',
+  'calculate-price',
+  'create-order',
+  'query-order',
+  'campaign-calendar',
+  'available-coupons',
+  'auto-bind-coupons',
+  'query-my-coupons',
+  'query-my-account',
+  'mall-points-products',
+  'mall-product-detail',
+  'mall-create-order',
+  'now-time-info'
+];
